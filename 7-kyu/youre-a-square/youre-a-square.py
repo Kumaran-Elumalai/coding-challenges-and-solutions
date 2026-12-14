@@ -1,9 +1,12 @@
-def is_square(n):    
+def is_square(n):
     if n < 0:
         return False
+​
+    #result = False
+​
+    for i in range(n + 1):
+        if i * i >= n:
+            return i*i==n
     
-    i = 0
-    while i * i < n:
-        i = i + 1
-        
-    return i*i == n
+    return False
+            
