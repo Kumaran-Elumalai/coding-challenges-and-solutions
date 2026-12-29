@@ -1,8 +1,12 @@
 def points(games):
     score  = 0
+    
     for i in games:
-        if i[0] > i[-1]:
+        x,y = i.split(":")
+        
+        if int(x) > int(y):
             score += 3
-        elif i[0] == i[-1]:
+        elif int(x) == int(y):
             score += 1
+            
     return score
