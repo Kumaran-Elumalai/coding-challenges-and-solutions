@@ -1,17 +1,11 @@
 def get_sum(a,b):
     total = 0
     
-    if a<b:
+    start = min(a,b)
+    end = max(a,b)
+    
+    for i in range(start, end+1):
+        total += i
         
-        for i in range(a,b+1):
-            total += i
-        return total
-    
-    elif a>b:
-        for i in range(b,a+1):
-            total += i
-        return total
-    
-    elif a ==b:
-        return a
+    return total
     
