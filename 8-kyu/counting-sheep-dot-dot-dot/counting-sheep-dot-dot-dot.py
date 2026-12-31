@@ -1,2 +1,6 @@
 def count_sheeps(sheep):
-    return sheep.count(True)
+    count = 0
+    for s in sheep:
+        if s:
+            count += 1
+    return count
